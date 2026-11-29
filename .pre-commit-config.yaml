@@ -12,14 +12,14 @@ repos:
       - id: trailing-whitespace
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: ef6cf06c079dd6b299dfc720b0f14400c9d168e1  # frozen: v0.17.5
+    rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10  # frozen: v0.17.6
     hooks:
       - id: ruff-check
         args: [ --fix ]
       - id: ruff-format
 
   - repo: https://github.com/astral-sh/ty-pre-commit
-    rev: 53d9c26363b275be71a9342a87d55c0d1825cc06  # frozen: v0.0.107
+    rev: 004647638a470595d07264d09d135adc6682be41  # frozen: v0.0.111
     hooks:
       - id: ty
 
@@ -34,7 +34,7 @@ repos:
       - id: editorconfig-checker
 
   - repo: https://github.com/TomerFi/aicfg
-    rev: 7a71c5c7e0d8d9ebdd4a2e9212c9bb04a49c687f  # frozen: 0.2.0
+    rev: bb75b6201a3670b56ae94cf86cd0a8103122a488  # frozen: 0.2.1
     hooks:
       - id: link
         args: ["agents", "--to", "claude-code"]
@@ -45,6 +45,6 @@ repos:
       - id: hadolint
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 00eaed0068329eb6ca6bcb8de7b46c372d8d1c19  # frozen: 0.13.9
+    rev: 81f5f4cd875cc74ecfdfae601ae47d3fd200ad8d  # frozen: 0.13.10
     hooks:
       - id: uv-lock
