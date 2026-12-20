@@ -152,15 +152,15 @@ wheels = [
 
 [[package]]
 name = "aioswitcher"
-version = "6.8.0"
+version = "6.8.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
     { name = "pycryptodome" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f0/df/0b6ea09245e5da3db833f12c4b43232954285bd09b234b2c5429810f5c4a/aioswitcher-6.8.0.tar.gz", hash = "sha256:2b7f7bac899338e136949b76bba004634f1b8b4595068fae6c6a265afeb31294", size = 843450, upload-time = "2026-12-06T22:34:51.565Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8f/2b/66c09e19a09979ce787c606c784f46d0a30918684bcc33a74cd75bf1509f/aioswitcher-6.8.1.tar.gz", hash = "sha256:4fc4abee78fe13f16109b1e269e562c968d6188a3da122d0cd554dd1c9b6d9ed", size = 845354, upload-time = "2026-12-10T12:03:03.953Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/63/b4/ffd49bbf0ed4a5f3caf8820fb89dfee81fa6da5c8b28e9f729592fcd73d3/aioswitcher-6.8.0-py3-none-any.whl", hash = "sha256:b942a2df6cc6c9be676be9a4ece1612b412a361ebfdbc8d8c8db5bf1f313e5c7", size = 636460, upload-time = "2026-12-06T22:34:50.135Z" },
+    { url = "https://files.pythonhosted.org/packages/c8/4a/0dfe9a494e012497876c1aa97f5a7692aab573c24ddb672b6659be3614df/aioswitcher-6.8.1-py3-none-any.whl", hash = "sha256:71a559083654d48083c97d86085c69d3b65209cec2ee33e735a1052899071511", size = 637056, upload-time = "2026-12-10T12:03:02.362Z" },
 ]
 
 [[package]]
@@ -900,7 +900,7 @@ docs = [
 [package.metadata]
 requires-dist = [
     { name = "aiohttp", specifier = "==3.14.5" },
-    { name = "aioswitcher", specifier = "==6.8.0" },
+    { name = "aioswitcher", specifier = "==6.8.1" },
 ]
 
 [package.metadata.requires-dev]
